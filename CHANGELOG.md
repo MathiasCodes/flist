@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-21
+
+### Changed
+- Releases are built with the shared workflows of [release-tools](https://github.com/MathiasCodes/release-tools):
+  one archive per platform with `SHA256SUMS`, installable with `install-tool`
+- The Windows executable links the VC++ runtime statically and runs without the VC++ Redistributable
+
+### Removed
+- Prebuilt macOS binaries; flist still builds and runs on macOS from source
+
 ## [1.0.0] - 2026-11-05
 
 Aligned with [SPECIFICATION.md](SPECIFICATION.md).

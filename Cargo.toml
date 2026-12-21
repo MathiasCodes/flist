@@ -1,6 +1,6 @@
 [package]
 name = "flist"
-version = "1.0.0"
+version = "1.0.1"
 authors = ["Mathias Koch"]
 edition = "2024"
 description = "Search and list files with file version information"
@@ -22,6 +22,9 @@ clap = { version = "4.5", features = ["derive"] }
 anyhow = "1.0"
 walkdir = "2.5"
 pelite = "0.10"
+
+[build-dependencies]
+static_vcruntime = "2.0"
 
 [profile.release]
 opt-level = "z"     # Optimize for size

@@ -17,13 +17,24 @@ A fast, cross-platform command-line tool for searching and listing files with op
 
 ### From Binary Releases
 
-Download the latest release for your platform from the [Releases](https://github.com/MathiasCodes/flist/releases) page:
+Releases contain packages for Windows and Linux (x86_64); see the [Releases](https://github.com/MathiasCodes/flist/releases) page.
+On macOS, build from source.
 
-- **Windows**: `flist-windows-x86_64.exe`
-- **Linux**: `flist-linux-x86_64`
-- **macOS**: `flist-macos-x86_64`
+Install or update with the installer of [release-tools](https://github.com/MathiasCodes/release-tools),
+which verifies the checksum and puts `flist` into `~/.local/bin`:
 
-Rename the binary to `flist` (or `flist.exe` on Windows) and add it to your PATH for easy access.
+```bash
+./install-tool.sh MathiasCodes/flist
+```
+
+```powershell
+pwsh install-tool.ps1 MathiasCodes/flist
+```
+
+Or download `flist-<version>-x86_64-pc-windows-msvc.zip` or `flist-<version>-x86_64-unknown-linux-gnu.tar.gz`,
+check it against `SHA256SUMS` and put the binary on your PATH.
+
+The Linux binary needs glibc 2.39 or later (e.g. Ubuntu 24.04, Fedora 40, Arch).
 
 ### From Source
 
