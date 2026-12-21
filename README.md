@@ -7,7 +7,7 @@ A fast, cross-platform command-line tool for searching and listing files with op
 - **Recursive file search** with pattern matching (supports wildcards)
 - **Extract and display file version information** from PE files (.exe, .dll)
 - **Filter files by version constraints** (minimum/maximum version)
-- **Sort output** by file path
+- **Sort output** by file path or file version
 - **Export results to file** for further processing
 - **Fast and efficient** - written in Rust for maximum performance
 - **Cross-platform** - works on Windows, Linux, and macOS
@@ -170,7 +170,7 @@ cargo build --release
 cargo test
 
 # Run directly with Cargo
-cargo run -- "*.dll" --include-file-version
+cargo run -- "*.dll" --file-version
 ```
 
 ### Cross-Compilation
